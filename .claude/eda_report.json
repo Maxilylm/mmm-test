@@ -1,0 +1,622 @@
+{
+  "metadata": {
+    "generated_at": "2026-02-23",
+    "dataset_path": "/Users/maximolorenzoylosada/Documents/mmm test/data/raw/data_mmm.csv",
+    "rows": 192,
+    "columns": 19,
+    "date_range": {
+      "start": "2021-01-02",
+      "end": "2024-08-31"
+    },
+    "analyst": "Claude Sonnet 4.6 - EDA Agent"
+  },
+  "summary_stats": {
+    "y": {
+      "count": 192,
+      "mean": 11.084705,
+      "std": 1.70173,
+      "min": 7.151164,
+      "q25": 10.047516,
+      "median": 11.176285,
+      "q75": 12.148565,
+      "max": 16.148672,
+      "skewness": 0.055376,
+      "kurtosis": 0.25236,
+      "zeros_count": 0,
+      "zeros_pct": 0.0,
+      "negative_count": 0,
+      "negative_pct": 0.0
+    },
+    "Facebook": {
+      "count": 192,
+      "mean": 0.531583,
+      "std": 0.32787,
+      "min": -0.143799,
+      "q25": 0.31032,
+      "median": 0.538889,
+      "q75": 0.733816,
+      "max": 1.489488,
+      "skewness": 0.203471,
+      "kurtosis": -0.201037,
+      "zeros_count": 0,
+      "zeros_pct": 0.0,
+      "negative_count": 8,
+      "negative_pct": 4.17
+    },
+    "Instagram": {
+      "count": 192,
+      "mean": 1.178643,
+      "std": 0.530727,
+      "min": 0.097078,
+      "q25": 0.796958,
+      "median": 1.136878,
+      "q75": 1.488406,
+      "max": 2.875379,
+      "skewness": 0.556501,
+      "kurtosis": 0.293829,
+      "zeros_count": 0,
+      "zeros_pct": 0.0,
+      "negative_count": 0,
+      "negative_pct": 0.0
+    },
+    "TikTok": {
+      "count": 192,
+      "mean": 1.792509,
+      "std": 1.160235,
+      "min": 0.258268,
+      "q25": 0.938029,
+      "median": 1.478776,
+      "q75": 2.367418,
+      "max": 6.375561,
+      "skewness": 1.31429,
+      "kurtosis": 2.046726,
+      "zeros_count": 0,
+      "zeros_pct": 0.0,
+      "negative_count": 0,
+      "negative_pct": 0.0
+    },
+    "Twitter": {
+      "count": 192,
+      "mean": 1.476804,
+      "std": 0.329751,
+      "min": 0.844456,
+      "q25": 1.258531,
+      "median": 1.440858,
+      "q75": 1.704667,
+      "max": 2.678117,
+      "skewness": 0.558094,
+      "kurtosis": 0.638257,
+      "zeros_count": 0,
+      "zeros_pct": 0.0,
+      "negative_count": 0,
+      "negative_pct": 0.0
+    },
+    "Youtube": {
+      "count": 192,
+      "mean": 0.519238,
+      "std": 0.303824,
+      "min": -0.129417,
+      "q25": 0.301082,
+      "median": 0.5098,
+      "q75": 0.71629,
+      "max": 1.533729,
+      "skewness": 0.352188,
+      "kurtosis": 0.318245,
+      "zeros_count": 0,
+      "zeros_pct": 0.0,
+      "negative_count": 4,
+      "negative_pct": 2.08
+    },
+    "TV": {
+      "count": 192,
+      "mean": 0.272872,
+      "std": 0.386616,
+      "min": 0.0,
+      "q25": 0.0,
+      "median": 0.0,
+      "q75": 0.749696,
+      "max": 0.99777,
+      "skewness": 0.815322,
+      "kurtosis": -1.181304,
+      "zeros_count": 125,
+      "zeros_pct": 65.1,
+      "negative_count": 0,
+      "negative_pct": 0.0
+    },
+    "Radio": {
+      "count": 192,
+      "mean": 0.231373,
+      "std": 0.364696,
+      "min": 0.0,
+      "q25": 0.0,
+      "median": 0.0,
+      "q75": 0.611845,
+      "max": 0.997439,
+      "skewness": 1.026538,
+      "kurtosis": -0.789092,
+      "zeros_count": 135,
+      "zeros_pct": 70.31,
+      "negative_count": 0,
+      "negative_pct": 0.0
+    },
+    "OOH": {
+      "count": 192,
+      "mean": 0.245322,
+      "std": 0.366961,
+      "min": 0.0,
+      "q25": 0.0,
+      "median": 0.0,
+      "q75": 0.616742,
+      "max": 0.996931,
+      "skewness": 0.934385,
+      "kurtosis": -0.942392,
+      "zeros_count": 130,
+      "zeros_pct": 67.71,
+      "negative_count": 0,
+      "negative_pct": 0.0
+    }
+  },
+  "missing_values": {
+    "date": 0,
+    "y": 0,
+    "event_1": 0,
+    "event_2": 0,
+    "event_3": 0,
+    "Facebook": 0,
+    "Instagram": 0,
+    "TikTok": 0,
+    "Twitter": 0,
+    "Youtube": 0,
+    "TV": 0,
+    "Radio": 0,
+    "OOH": 0,
+    "New_Year's_Day": 0,
+    "Independence_Day": 0,
+    "Labor_Day": 0,
+    "Veterans_Day": 0,
+    "Thanksgiving": 0,
+    "Christmas_Day": 0
+  },
+  "correlations": {
+    "y_vs_channels": {
+      "Facebook": 0.815761,
+      "Instagram": 0.546667,
+      "TikTok": 0.366,
+      "Twitter": 0.572515,
+      "Youtube": 0.80496,
+      "TV": 0.071599,
+      "Radio": 0.163956,
+      "OOH": 0.061857
+    },
+    "channel_matrix": {
+      "Facebook": {
+        "Facebook": 1.0,
+        "Instagram": 0.529776,
+        "TikTok": 0.218176,
+        "Twitter": 0.59096,
+        "Youtube": 0.972458,
+        "TV": -0.062604,
+        "Radio": 0.017137,
+        "OOH": -0.093052
+      },
+      "Instagram": {
+        "Facebook": 0.529776,
+        "Instagram": 1.0,
+        "TikTok": 0.05554,
+        "Twitter": 0.297094,
+        "Youtube": 0.557265,
+        "TV": -0.059905,
+        "Radio": 0.027829,
+        "OOH": -0.029167
+      },
+      "TikTok": {
+        "Facebook": 0.218176,
+        "Instagram": 0.05554,
+        "TikTok": 1.0,
+        "Twitter": 0.291734,
+        "Youtube": 0.212554,
+        "TV": -0.153839,
+        "Radio": -0.045335,
+        "OOH": -0.053515
+      },
+      "Twitter": {
+        "Facebook": 0.59096,
+        "Instagram": 0.297094,
+        "TikTok": 0.291734,
+        "Twitter": 1.0,
+        "Youtube": 0.600991,
+        "TV": -0.04345,
+        "Radio": 0.085784,
+        "OOH": -0.127691
+      },
+      "Youtube": {
+        "Facebook": 0.972458,
+        "Instagram": 0.557265,
+        "TikTok": 0.212554,
+        "Twitter": 0.600991,
+        "Youtube": 1.0,
+        "TV": -0.058127,
+        "Radio": -0.00045,
+        "OOH": -0.128855
+      },
+      "TV": {
+        "Facebook": -0.062604,
+        "Instagram": -0.059905,
+        "TikTok": -0.153839,
+        "Twitter": -0.04345,
+        "Youtube": -0.058127,
+        "TV": 1.0,
+        "Radio": -0.0625,
+        "OOH": 0.013817
+      },
+      "Radio": {
+        "Facebook": 0.017137,
+        "Instagram": 0.027829,
+        "TikTok": -0.045335,
+        "Twitter": 0.085784,
+        "Youtube": -0.00045,
+        "TV": -0.0625,
+        "Radio": 1.0,
+        "OOH": 0.113619
+      },
+      "OOH": {
+        "Facebook": -0.093052,
+        "Instagram": -0.029167,
+        "TikTok": -0.053515,
+        "Twitter": -0.127691,
+        "Youtube": -0.128855,
+        "TV": 0.013817,
+        "Radio": 0.113619,
+        "OOH": 1.0
+      }
+    },
+    "vif_scores": {
+      "Facebook": 68.8876,
+      "Instagram": 7.8314,
+      "TikTok": 3.8072,
+      "Twitter": 13.006,
+      "Youtube": 80.0908,
+      "TV": 1.4982,
+      "Radio": 1.4636,
+      "OOH": 1.4674
+    },
+    "high_multicollinearity_pairs": [
+      {
+        "channels": [
+          "Facebook",
+          "Youtube"
+        ],
+        "correlation": 0.972,
+        "severity": "SEVERE"
+      },
+      {
+        "channels": [
+          "Twitter",
+          "Youtube"
+        ],
+        "correlation": 0.601,
+        "severity": "MODERATE"
+      },
+      {
+        "channels": [
+          "Facebook",
+          "Twitter"
+        ],
+        "correlation": 0.591,
+        "severity": "MODERATE"
+      },
+      {
+        "channels": [
+          "Instagram",
+          "Youtube"
+        ],
+        "correlation": 0.557,
+        "severity": "MODERATE"
+      },
+      {
+        "channels": [
+          "Facebook",
+          "Instagram"
+        ],
+        "correlation": 0.53,
+        "severity": "MODERATE"
+      }
+    ]
+  },
+  "column_types": {
+    "date": {
+      "dtype": "datetime",
+      "role": "date_index"
+    },
+    "y": {
+      "dtype": "float64",
+      "role": "target"
+    },
+    "event_1": {
+      "dtype": "int64",
+      "role": "event_indicator",
+      "binary": true,
+      "frequency_count": 1
+    },
+    "event_2": {
+      "dtype": "int64",
+      "role": "event_indicator",
+      "binary": true,
+      "frequency_count": 1
+    },
+    "event_3": {
+      "dtype": "int64",
+      "role": "event_indicator",
+      "binary": true,
+      "frequency_count": 1
+    },
+    "Facebook": {
+      "dtype": "float64",
+      "role": "media_channel",
+      "sub_type": "digital",
+      "zero_inflated": false,
+      "has_negatives": true
+    },
+    "Instagram": {
+      "dtype": "float64",
+      "role": "media_channel",
+      "sub_type": "digital",
+      "zero_inflated": false,
+      "has_negatives": false
+    },
+    "TikTok": {
+      "dtype": "float64",
+      "role": "media_channel",
+      "sub_type": "digital",
+      "zero_inflated": false,
+      "has_negatives": false
+    },
+    "Twitter": {
+      "dtype": "float64",
+      "role": "media_channel",
+      "sub_type": "digital",
+      "zero_inflated": false,
+      "has_negatives": false
+    },
+    "Youtube": {
+      "dtype": "float64",
+      "role": "media_channel",
+      "sub_type": "digital",
+      "zero_inflated": false,
+      "has_negatives": true
+    },
+    "TV": {
+      "dtype": "float64",
+      "role": "media_channel",
+      "sub_type": "offline",
+      "zero_inflated": true,
+      "has_negatives": false
+    },
+    "Radio": {
+      "dtype": "float64",
+      "role": "media_channel",
+      "sub_type": "offline",
+      "zero_inflated": true,
+      "has_negatives": false
+    },
+    "OOH": {
+      "dtype": "float64",
+      "role": "media_channel",
+      "sub_type": "offline",
+      "zero_inflated": true,
+      "has_negatives": false
+    },
+    "New_Year's_Day": {
+      "dtype": "int64",
+      "role": "holiday_indicator",
+      "binary": true,
+      "frequency_count": 4
+    },
+    "Independence_Day": {
+      "dtype": "int64",
+      "role": "holiday_indicator",
+      "binary": true,
+      "frequency_count": 4
+    },
+    "Labor_Day": {
+      "dtype": "int64",
+      "role": "holiday_indicator",
+      "binary": true,
+      "frequency_count": 3
+    },
+    "Veterans_Day": {
+      "dtype": "int64",
+      "role": "holiday_indicator",
+      "binary": true,
+      "frequency_count": 3
+    },
+    "Thanksgiving": {
+      "dtype": "int64",
+      "role": "holiday_indicator",
+      "binary": true,
+      "frequency_count": 3
+    },
+    "Christmas_Day": {
+      "dtype": "int64",
+      "role": "holiday_indicator",
+      "binary": true,
+      "frequency_count": 3
+    }
+  },
+  "key_findings": [
+    {
+      "id": 1,
+      "category": "Data Quality",
+      "severity": "HIGH",
+      "finding": "Facebook has 8 negative spend values (4.2% of weeks), and Youtube has 4 negative values (2.1%). Spend cannot be negative \u2014 likely data entry errors or preprocessing artifacts.",
+      "affected_columns": [
+        "Facebook",
+        "Youtube"
+      ],
+      "specific_dates": {
+        "Facebook_negatives": [
+          "2021-07-24",
+          "2021-07-31",
+          "2023-07-15",
+          "2023-08-12",
+          "2023-08-19",
+          "2023-08-26",
+          "2024-07-20",
+          "2024-07-27"
+        ],
+        "Youtube_negatives": [
+          "2021-07-31",
+          "2023-08-12",
+          "2023-08-19",
+          "2024-07-27"
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "category": "Multicollinearity",
+      "severity": "CRITICAL",
+      "finding": "Facebook and Youtube have Pearson r=0.972 and VIF scores of 68.9 and 80.1 \u2014 extreme multicollinearity. They move together almost perfectly, making standard regression unable to separate their individual effects.",
+      "affected_columns": [
+        "Facebook",
+        "Youtube"
+      ],
+      "vif": {
+        "Facebook": 68.9,
+        "Youtube": 80.1
+      }
+    },
+    {
+      "id": 3,
+      "category": "Zero-Inflation",
+      "severity": "HIGH",
+      "finding": "TV (65.1%), Radio (70.3%), and OOH (67.7%) are zero for roughly two-thirds of weeks. These offline channels are used sporadically (burst/flights), violating OLS assumptions. Zero-inflated or hurdle model treatment required.",
+      "affected_columns": [
+        "TV",
+        "Radio",
+        "OOH"
+      ],
+      "zero_pcts": {
+        "TV": 65.1,
+        "Radio": 70.3,
+        "OOH": 67.7
+      }
+    },
+    {
+      "id": 4,
+      "category": "Target Variable",
+      "severity": "INFO",
+      "finding": "y is approximately normally distributed (skewness=0.055, kurtosis=0.25). Mean=11.08, std=1.70. Strong positive autocorrelation at lag 1 (r=0.760) and lag 2 (r=0.646), indicating baseline inertia or carryover effects.",
+      "affected_columns": [
+        "y"
+      ],
+      "autocorrelation": {
+        "lag_1": 0.7601,
+        "lag_2": 0.6457,
+        "lag_4": 0.5006,
+        "lag_13": -0.1542,
+        "lag_26": 0.0856
+      }
+    },
+    {
+      "id": 5,
+      "category": "Seasonality",
+      "severity": "HIGH",
+      "finding": "Strong quarterly seasonality. Q4 is peak (mean=12.81, +16% vs overall), Q3 is trough (mean=9.54, -14%). November highest month (mean=13.82), July lowest (mean=9.14). Pattern consistent across all 4 years.",
+      "affected_columns": [
+        "y"
+      ],
+      "monthly_means": {
+        "Jan": 11.633,
+        "Feb": 10.582,
+        "Mar": 10.764,
+        "Apr": 11.401,
+        "May": 11.52,
+        "Jun": 10.915,
+        "Jul": 9.143,
+        "Aug": 9.668,
+        "Sep": 9.969,
+        "Oct": 11.659,
+        "Nov": 13.82,
+        "Dec": 13.087
+      }
+    },
+    {
+      "id": 6,
+      "category": "Channel Effectiveness",
+      "severity": "INFO",
+      "finding": "Digital channels show strong correlation with y (Facebook r=0.816, Youtube r=0.805, Twitter r=0.573, Instagram r=0.547). Offline channels show very weak correlations (TV r=0.072, Radio r=0.164, OOH r=0.062), partly suppressed by high zero ratios.",
+      "affected_columns": [
+        "Facebook",
+        "Youtube",
+        "Twitter",
+        "Instagram",
+        "TV",
+        "Radio",
+        "OOH"
+      ]
+    },
+    {
+      "id": 7,
+      "category": "Events",
+      "severity": "LOW",
+      "finding": "Each event indicator fires only once in 192 weeks (0.5% frequency), providing negligible statistical power as regression covariates. Consider removing or consolidating.",
+      "affected_columns": [
+        "event_1",
+        "event_2",
+        "event_3"
+      ]
+    },
+    {
+      "id": 8,
+      "category": "Data Coverage",
+      "severity": "INFO",
+      "finding": "192 consecutive weekly observations, no gaps, no duplicates. Date range: 2021-01-02 to 2024-08-31. 2024 is incomplete (35 of ~52 weeks), which may widen annual uncertainty bounds.",
+      "affected_columns": [
+        "date"
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "priority": 1,
+      "category": "Data Correction",
+      "action": "Investigate and clip the 12 negative spend values in Facebook (8) and Youtube (4) to zero. Diagnose root cause in upstream preprocessing pipeline."
+    },
+    {
+      "priority": 2,
+      "category": "Multicollinearity Treatment",
+      "action": "Facebook and Youtube (r=0.972, VIF>68) must be addressed before modeling. Options: (a) combine into a composite channel, (b) use Ridge/Lasso regularization, (c) Bayesian MMM with informative priors to constrain coefficients."
+    },
+    {
+      "priority": 3,
+      "category": "Offline Channel Modeling",
+      "action": "For TV, Radio, and OOH (65-70% zeros), use a flighting indicator dummy alongside the spend variable. Apply adstock transformations. Consider zero-inflated model treatment."
+    },
+    {
+      "priority": 4,
+      "category": "Seasonality Controls",
+      "action": "Include month or quarter fixed effects, or a Fourier series decomposition. Q4 (+16%) and Q3 (-14%) effects are large and will confound channel attribution if not controlled."
+    },
+    {
+      "priority": 5,
+      "category": "Carryover / Adstock",
+      "action": "Strong lag-1 autocorrelation of y (r=0.760) suggests media carryover effects. Apply geometric or Weibull adstock transformations to media variables before modeling."
+    },
+    {
+      "priority": 6,
+      "category": "Event Variables",
+      "action": "Event indicators each fire once in 192 rows \u2014 remove or consolidate into a single generic event flag. Single-occurrence variables cannot be reliably estimated in regression."
+    },
+    {
+      "priority": 7,
+      "category": "Data Completeness",
+      "action": "Collect full-year 2024 data to balance annual comparisons. 35/52 weeks in 2024 will widen attribution uncertainty for that year."
+    },
+    {
+      "priority": 8,
+      "category": "Model Selection",
+      "action": "Given multicollinearity, zero-inflation, seasonality, and carryover, a Bayesian MMM framework (PyMC-Marketing, LightweightMMM, or Meridian) is strongly preferred over OLS. Bayesian priors regularize collinear channels and provide uncertainty quantification."
+    }
+  ]
+}
