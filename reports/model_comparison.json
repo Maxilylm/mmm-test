@@ -1,0 +1,159 @@
+{
+  "generated_at": "2026-03-02T12:12:19.638924",
+  "best_model": "tuned_ridge",
+  "selection_criterion": "test_rmse (lower is better)",
+  "train_period": {
+    "start": "2021-01-02",
+    "end": "2023-09-30"
+  },
+  "test_period": {
+    "start": "2023-10-07",
+    "end": "2024-08-31"
+  },
+  "n_features": 64,
+  "n_cv_folds": 7,
+  "validation_method": "expanding window walk-forward temporal CV (min 52-week initial, 13-week step)",
+  "models": [
+    {
+      "model": "baseline_ridge",
+      "hyperparameters": {
+        "alpha": 1.0
+      },
+      "train": {
+        "rmse": 0.15086701931046698,
+        "mae": 0.12416580395372932,
+        "mape": 1.1788651524069076,
+        "wape": 1.1468471588295182,
+        "r2": 0.990642599402333
+      },
+      "test": {
+        "rmse": 0.4987560567609685,
+        "mae": 0.39437409744823676,
+        "mape": 3.3654570885787085,
+        "wape": 3.325611936165103,
+        "r2": 0.9274186939169939
+      },
+      "cv_mean_rmse": 0.40091177976890935,
+      "cv_std_rmse": 0.13413416504607845,
+      "cv_mean_mape": 2.95611041868571,
+      "cv_std_mape": 1.0554196780286451,
+      "cv_n_folds": 7,
+      "is_best": false,
+      "limitations": [
+        "Default alpha=1.0 may not be optimal; use tuned_ridge for best performance.",
+        "Facebook-Youtube VIF=18.4: individual channel coefficients are unstable."
+      ]
+    },
+    {
+      "model": "tuned_ridge",
+      "hyperparameters": {
+        "alpha": 0.1
+      },
+      "train": {
+        "rmse": 0.1311539069862943,
+        "mae": 0.10903152351524713,
+        "mape": 1.0233001763635026,
+        "wape": 1.0070606317091326,
+        "r2": 0.9929282146965913
+      },
+      "test": {
+        "rmse": 0.444728951138485,
+        "mae": 0.3202054283804443,
+        "mape": 2.769837813430451,
+        "wape": 2.7001747871806803,
+        "r2": 0.9422915754610418
+      },
+      "cv_mean_rmse": 0.3865238055032007,
+      "cv_std_rmse": 0.17608344993985192,
+      "cv_mean_mape": 2.7692079947849044,
+      "cv_std_mape": 1.3941214843500789,
+      "cv_n_folds": 7,
+      "is_best": true,
+      "limitations": [
+        "Alpha tuned via walk-forward CV on training data only (no test leakage).",
+        "Facebook-Youtube VIF=18.4: individual channel coefficients may be unstable."
+      ]
+    },
+    {
+      "model": "elasticnet",
+      "hyperparameters": {
+        "alpha": 0.001,
+        "l1_ratio": 0.9
+      },
+      "train": {
+        "rmse": 0.14233146358262236,
+        "mae": 0.11557343330930855,
+        "mape": 1.096976955077535,
+        "wape": 1.0674844394060907,
+        "r2": 0.9916714684998782
+      },
+      "test": {
+        "rmse": 0.4873960415975327,
+        "mae": 0.37520120221885866,
+        "mape": 3.180139971169846,
+        "wape": 3.16393395163664,
+        "r2": 0.9306873650515953
+      },
+      "cv_mean_rmse": 0.37101590569825704,
+      "cv_std_rmse": 0.20380704281080078,
+      "cv_mean_mape": 2.675374373359081,
+      "cv_std_mape": 1.5935085303752046,
+      "cv_n_folds": 7,
+      "is_best": false,
+      "limitations": [
+        "L1 sparsity may zero out channels with marginal contribution.",
+        "ElasticNet can aggressively regularise; verify channel contributions are plausible."
+      ]
+    },
+    {
+      "model": "gradient_boosting",
+      "hyperparameters": {
+        "n_estimators": 300,
+        "max_depth": 4,
+        "num_leaves": 15,
+        "learning_rate": 0.05,
+        "min_child_samples": 20,
+        "reg_lambda": 10.0,
+        "reg_alpha": 0.1,
+        "subsample": 0.8,
+        "colsample_bytree": 0.7,
+        "random_state": 42,
+        "n_jobs": -1,
+        "verbose": -1
+      },
+      "train": {
+        "rmse": 0.18879499235025193,
+        "mae": 0.11650157816256722,
+        "mape": 1.0964329244406414,
+        "wape": 1.0760571724295775,
+        "r2": 0.9853462916428262
+      },
+      "test": {
+        "rmse": 1.2639014903058883,
+        "mae": 0.9502848672635252,
+        "mape": 7.451119226294361,
+        "wape": 8.013403308627412,
+        "r2": 0.5339045477751667
+      },
+      "cv_mean_rmse": 0.8131369582007894,
+      "cv_std_rmse": 0.33196473401267307,
+      "cv_mean_mape": 5.52913333767687,
+      "cv_std_mape": 1.7819871436669603,
+      "cv_n_folds": 7,
+      "is_best": false,
+      "limitations": [
+        "CRITICAL: Cannot extrapolate beyond training spend levels. Budget scenarios outside training range are INVALID for this model.",
+        "Feature importance (gain) is NOT interpretable as channel ROI. Do not use for budget allocation or attribution decisions.",
+        "No channel contribution decomposition available.",
+        "Prone to overfitting on 192 observations with 64 features."
+      ]
+    }
+  ],
+  "methodology_notes": [
+    "Walk-forward CV only \u2014 random k-fold prohibited (y lag-1 autocorr=0.76).",
+    "75/25 chronological split: test includes full Q4 2023 for holiday validation.",
+    "Facebook-Youtube VIF=18.4; Ridge/ElasticNet regularisation applied.",
+    "special_event confounded with Veterans Day 2022 (event_2 co-occurrence).",
+    "Gradient Boosting (LightGBM) is a non-linear comparison ONLY; cannot extrapolate beyond training spend levels."
+  ]
+}

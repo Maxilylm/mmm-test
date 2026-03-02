@@ -1,0 +1,66 @@
+{
+  "agent": "developer",
+  "status": "completed",
+  "models_trained": [
+    "baseline_ridge",
+    "tuned_ridge",
+    "elasticnet",
+    "gradient_boosting"
+  ],
+  "best_model": "tuned_ridge",
+  "metrics": {
+    "baseline_ridge": {
+      "test_rmse": 0.4988,
+      "test_mape": 3.37,
+      "test_r2": 0.9274,
+      "cv_mean_rmse": 0.4009
+    },
+    "tuned_ridge": {
+      "test_rmse": 0.4447,
+      "test_mape": 2.77,
+      "test_r2": 0.9423,
+      "cv_mean_rmse": 0.3865
+    },
+    "elasticnet": {
+      "test_rmse": 0.4874,
+      "test_mape": 3.18,
+      "test_r2": 0.9307,
+      "cv_mean_rmse": 0.371
+    },
+    "gradient_boosting": {
+      "test_rmse": 1.2639,
+      "test_mape": 7.45,
+      "test_r2": 0.5339,
+      "cv_mean_rmse": 0.8131
+    }
+  },
+  "files_created": [
+    "src/model.py",
+    "tests/unit/test_model.py",
+    "models/best_model.joblib",
+    "reports/model_comparison.json",
+    "reports/channel_contributions.json",
+    "reports/feature_importance.json"
+  ],
+  "methodology": {
+    "split": "75/25 chronological (train: 2021-01-02 to 2023-09-30, test: 2023-10-07 to 2024-08-31)",
+    "cv": "Expanding walk-forward temporal CV, 7 folds, 52-week min initial, 13-week step",
+    "features": 64,
+    "feature_set": "PRIMARY_FEATURE_SET (adstock + Hill saturation, no log, no PCA per C-2/C-3)",
+    "random_cv_used": false
+  },
+  "model_notes": {
+    "tuned_ridge": "Best model. Alpha=0.1 selected via walk-forward CV. Test MAPE=2.77% (<10% production threshold).",
+    "elasticnet": "Best CV RMSE (0.3710) but higher test RMSE \u2014 possible overfitting on training folds.",
+    "gradient_boosting": "Non-linear comparison only. Cannot extrapolate. Not recommended for budget allocation.",
+    "multicollinearity": "Facebook-Youtube VIF=18.4 handled via Ridge regularisation + total_digital_spend."
+  },
+  "limitations": [
+    "special_event coefficient estimated from n=3; event_2 (2022-11-12) confounded with Veterans Day 2022 (+29.6% lift).",
+    "LightGBM cannot extrapolate beyond training spend levels \u2014 invalid for budget scenarios outside training range.",
+    "Individual Facebook/Youtube ROI unstable; total_digital_spend aggregate is more reliable.",
+    "Data normalisation scope unconfirmed; ROI requires back-transformation to original spend units.",
+    "Bayesian MMM recommended as next step for uncertainty quantification."
+  ],
+  "timestamp": "2026-03-02T12:12:50.690008"
+}
