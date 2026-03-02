@@ -1,0 +1,148 @@
+{
+  "generated_at": "2026-03-02T12:18:08.114381",
+  "best_model": "tuned_ridge",
+  "hyperparameters": {
+    "alpha": 0.1
+  },
+  "train_period": {
+    "start": "2021-01-02",
+    "end": "2023-09-30",
+    "n_weeks": 144
+  },
+  "test_period": {
+    "start": "2023-10-07",
+    "end": "2024-08-31",
+    "n_weeks": 48
+  },
+  "n_features": 64,
+  "metrics": {
+    "train": {
+      "rmse": 0.1311539069862943,
+      "mae": 0.10903152351524713,
+      "mape": 1.0233001763635026,
+      "wape": 1.0070606317091326,
+      "r2": 0.9929282146965913
+    },
+    "test": {
+      "rmse": 0.444728951138485,
+      "mae": 0.3202054283804443,
+      "mape": 2.769837813430451,
+      "wape": 2.7001747871806803,
+      "r2": 0.9422915754610418
+    },
+    "cv": {
+      "mean_rmse": 0.3865238055032007,
+      "std_rmse": 0.17608344993985192,
+      "mean_mape": 2.7692079947849044,
+      "std_mape": 1.3941214843500789,
+      "n_folds": 7,
+      "fold_rmse": [
+        0.7209655795707349,
+        0.45914938684629697,
+        0.48677571288716154,
+        0.393007802335963,
+        0.19494872577318373,
+        0.24993415040625716,
+        0.20088528070280753
+      ],
+      "fold_mape": [
+        5.273495718011008,
+        3.1992792837721677,
+        4.240333431765175,
+        1.8741117702201486,
+        1.374746370765456,
+        1.7183673543207187,
+        1.7041220346396615
+      ],
+      "fold_r2": [
+        -2.0174235761011423,
+        0.6092885400814454,
+        0.845285845134437,
+        0.89169847778249,
+        0.8972718182102186,
+        0.9193724555162279,
+        0.9826535871940962
+      ]
+    }
+  },
+  "diagnostics": {
+    "durbin_watson": 1.187943,
+    "durbin_watson_interpretation": "Positive residual autocorrelation (DW <= 1.5)",
+    "shapiro_wilk": {
+      "statistic": 0.824802,
+      "p_value": 0.0,
+      "normal_at_0_05": false
+    },
+    "residual_mean": 0.023574,
+    "residual_std": 0.248578,
+    "residual_max_abs": 1.846901
+  },
+  "mape_by_quarter": {
+    "2021Q1": 1.3636,
+    "2021Q2": 0.936,
+    "2021Q3": 1.1405,
+    "2021Q4": 0.897,
+    "2022Q1": 0.8649,
+    "2022Q2": 1.0923,
+    "2022Q3": 0.9391,
+    "2022Q4": 0.9057,
+    "2023Q1": 0.8982,
+    "2023Q2": 1.3124,
+    "2023Q3": 0.9144,
+    "2023Q4": 3.5008,
+    "2024Q1": 2.3583,
+    "2024Q2": 1.512,
+    "2024Q3": 4.1253
+  },
+  "visualisations": [
+    "/Users/maximolorenzoylosada/Documents/mmm test/reports/actual_vs_predicted.png",
+    "/Users/maximolorenzoylosada/Documents/mmm test/reports/residual_analysis.png",
+    "/Users/maximolorenzoylosada/Documents/mmm test/reports/feature_importance.png",
+    "/Users/maximolorenzoylosada/Documents/mmm test/reports/channel_contributions.png",
+    "/Users/maximolorenzoylosada/Documents/mmm test/reports/model_comparison.png",
+    "/Users/maximolorenzoylosada/Documents/mmm test/reports/walk_forward_cv.png"
+  ],
+  "model_comparison_summary": {
+    "baseline_ridge": {
+      "test_rmse": 0.4987560567609685,
+      "test_mape": 3.3654570885787085,
+      "test_r2": 0.9274186939169939,
+      "cv_mean_rmse": 0.40091177976890935,
+      "is_best": false
+    },
+    "tuned_ridge": {
+      "test_rmse": 0.444728951138485,
+      "test_mape": 2.769837813430451,
+      "test_r2": 0.9422915754610418,
+      "cv_mean_rmse": 0.3865238055032007,
+      "is_best": true
+    },
+    "elasticnet": {
+      "test_rmse": 0.4873960415975327,
+      "test_mape": 3.180139971169846,
+      "test_r2": 0.9306873650515953,
+      "cv_mean_rmse": 0.37101590569825704,
+      "is_best": false
+    },
+    "gradient_boosting": {
+      "test_rmse": 1.2639014903058883,
+      "test_mape": 7.451119226294361,
+      "test_r2": 0.5339045477751667,
+      "cv_mean_rmse": 0.8131369582007894,
+      "is_best": false
+    }
+  },
+  "methodology": {
+    "split": "75/25 chronological (train: 2021-01-02 to 2023-09-30, test: 2023-10-07 to 2024-08-31)",
+    "cv": "Expanding walk-forward temporal CV, 7 folds, 52-week min initial, 13-week step",
+    "feature_set": "PRIMARY_FEATURE_SET (adstock + Hill saturation, 64 features)",
+    "scaling": "StandardScaler fit on train only (no leakage)"
+  },
+  "limitations": [
+    "special_event coefficient estimated from n=3 observations; event_2 (2022-11-12) confounded with Veterans Day 2022 (+29.6% lift).",
+    "Individual Facebook/Youtube coefficients unstable (VIF=18.4); total_digital_spend aggregate is more reliable.",
+    "Data normalisation scope unconfirmed; ROI requires back-transformation to original spend units.",
+    "Gradient Boosting cannot extrapolate beyond training spend levels \u2014 not valid for budget scenarios outside training range.",
+    "Bayesian MMM recommended as next step for uncertainty quantification."
+  ]
+}
