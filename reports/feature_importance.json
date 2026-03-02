@@ -1,0 +1,2062 @@
+{
+  "generated_at": "2026-03-02T12:12:19.643112",
+  "note": "For linear models (Ridge, ElasticNet): importance = signed coefficient. For LightGBM: importance = split gain (NOT ROI; do not use for attribution). Top features listed in order of abs(importance).",
+  "models": {
+    "baseline_ridge": [
+      {
+        "model": "baseline_ridge",
+        "feature": "sat_hill_tiktok",
+        "importance": 0.6135835278445796,
+        "abs_importance": 0.6135835278445796,
+        "rank": 1,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "total_digital_spend",
+        "importance": 0.5921530344753293,
+        "abs_importance": 0.5921530344753293,
+        "rank": 2,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "adstock_tv",
+        "importance": 0.33616944076147215,
+        "abs_importance": 0.33616944076147215,
+        "rank": 3,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "trend_linear",
+        "importance": 0.28454187697541045,
+        "abs_importance": 0.28454187697541045,
+        "rank": 4,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "adstock_facebook",
+        "importance": 0.27792000079677837,
+        "abs_importance": 0.27792000079677837,
+        "rank": 5,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "special_event",
+        "importance": 0.25379565408023985,
+        "abs_importance": 0.25379565408023985,
+        "rank": 6,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "sat_hill_twitter",
+        "importance": 0.2433126025029047,
+        "abs_importance": 0.2433126025029047,
+        "rank": 7,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "sat_hill_instagram",
+        "importance": 0.21414122997559462,
+        "abs_importance": 0.21414122997559462,
+        "rank": 8,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "adstock_youtube",
+        "importance": 0.20422411550047476,
+        "abs_importance": 0.20422411550047476,
+        "rank": 9,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "adstock_tiktok",
+        "importance": -0.20191035999592158,
+        "abs_importance": 0.20191035999592158,
+        "rank": 10,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "sat_hill_ooh",
+        "importance": 0.19312280735253362,
+        "abs_importance": 0.19312280735253362,
+        "rank": 11,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "adstock_ooh",
+        "importance": 0.18718742294175494,
+        "abs_importance": 0.18718742294175494,
+        "rank": 12,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "adstock_radio",
+        "importance": 0.14916038102053214,
+        "abs_importance": 0.14916038102053214,
+        "rank": 13,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "roll4w_facebook",
+        "importance": -0.1420981384519687,
+        "abs_importance": 0.1420981384519687,
+        "rank": 14,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "sat_hill_radio",
+        "importance": 0.13712918559470472,
+        "abs_importance": 0.13712918559470472,
+        "rank": 15,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "is_q4",
+        "importance": 0.12524928426384951,
+        "abs_importance": 0.12524928426384951,
+        "rank": 16,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "sat_hill_youtube",
+        "importance": 0.12175309784513424,
+        "abs_importance": 0.12175309784513424,
+        "rank": 17,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "roll8w_youtube",
+        "importance": 0.12164597961366723,
+        "abs_importance": 0.12164597961366723,
+        "rank": 18,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "year_2023",
+        "importance": 0.1211314238856119,
+        "abs_importance": 0.1211314238856119,
+        "rank": 19,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "lag2_facebook",
+        "importance": -0.1124264613065187,
+        "abs_importance": 0.1124264613065187,
+        "rank": 20,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "year_2022",
+        "importance": 0.11117515823470701,
+        "abs_importance": 0.11117515823470701,
+        "rank": 21,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "roll8w_tv",
+        "importance": -0.09097709463483776,
+        "abs_importance": 0.09097709463483776,
+        "rank": 22,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "lag4_facebook",
+        "importance": -0.08470268508356318,
+        "abs_importance": 0.08470268508356318,
+        "rank": 23,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "is_q3",
+        "importance": 0.08220584181230531,
+        "abs_importance": 0.08220584181230531,
+        "rank": 24,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "roll8w_facebook",
+        "importance": 0.07916561404811291,
+        "abs_importance": 0.07916561404811291,
+        "rank": 25,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "roll4w_youtube",
+        "importance": -0.0783193002538976,
+        "abs_importance": 0.0783193002538976,
+        "rank": 26,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "sat_hill_tv",
+        "importance": 0.07679778174133642,
+        "abs_importance": 0.07679778174133642,
+        "rank": 27,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "roll4w_tiktok",
+        "importance": 0.07036259900906168,
+        "abs_importance": 0.07036259900906168,
+        "rank": 28,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "roll8w_twitter",
+        "importance": -0.06839657447608521,
+        "abs_importance": 0.06839657447608521,
+        "rank": 29,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "roll8w_instagram",
+        "importance": 0.06806607476936997,
+        "abs_importance": 0.06806607476936997,
+        "rank": 30,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "lag1_facebook",
+        "importance": -0.06801692818954953,
+        "abs_importance": 0.06801692818954953,
+        "rank": 31,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "sin_month",
+        "importance": 0.06549236443114369,
+        "abs_importance": 0.06549236443114369,
+        "rank": 32,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "interact_tv_radio",
+        "importance": -0.061896434513278156,
+        "abs_importance": 0.061896434513278156,
+        "rank": 33,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "lag2_youtube",
+        "importance": 0.05596850742507788,
+        "abs_importance": 0.05596850742507788,
+        "rank": 34,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "interact_digital_q4",
+        "importance": -0.054566889807846075,
+        "abs_importance": 0.054566889807846075,
+        "rank": 35,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "roll4w_twitter",
+        "importance": -0.04979052113174557,
+        "abs_importance": 0.04979052113174557,
+        "rank": 36,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "roll4w_ooh",
+        "importance": -0.04735663305951433,
+        "abs_importance": 0.04735663305951433,
+        "rank": 37,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "lag1_twitter",
+        "importance": 0.04684233388320058,
+        "abs_importance": 0.04684233388320058,
+        "rank": 38,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "roll8w_ooh",
+        "importance": -0.0398331893993495,
+        "abs_importance": 0.0398331893993495,
+        "rank": 39,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "lag4_youtube",
+        "importance": 0.03755234555056444,
+        "abs_importance": 0.03755234555056444,
+        "rank": 40,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "roll8w_radio",
+        "importance": -0.029114827657861768,
+        "abs_importance": 0.029114827657861768,
+        "rank": 41,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "Veterans_Day",
+        "importance": 0.029011979130357263,
+        "abs_importance": 0.029011979130357263,
+        "rank": 42,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "New_Year's_Day",
+        "importance": -0.025352120948525222,
+        "abs_importance": 0.025352120948525222,
+        "rank": 43,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "Independence_Day",
+        "importance": -0.02427695736316444,
+        "abs_importance": 0.02427695736316444,
+        "rank": 44,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "lag2_twitter",
+        "importance": 0.022643117014662942,
+        "abs_importance": 0.022643117014662942,
+        "rank": 45,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "cos_month",
+        "importance": -0.021095936144839317,
+        "abs_importance": 0.021095936144839317,
+        "rank": 46,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "roll8w_tiktok",
+        "importance": -0.020971433195717083,
+        "abs_importance": 0.020971433195717083,
+        "rank": 47,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "sin_week",
+        "importance": -0.019640520365865152,
+        "abs_importance": 0.019640520365865152,
+        "rank": 48,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "cos_week",
+        "importance": -0.019583367856274993,
+        "abs_importance": 0.019583367856274993,
+        "rank": 49,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "Thanksgiving",
+        "importance": -0.018399288108214566,
+        "abs_importance": 0.018399288108214566,
+        "rank": 50,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "lag1_youtube",
+        "importance": 0.017868716890336086,
+        "abs_importance": 0.017868716890336086,
+        "rank": 51,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "lag1_instagram",
+        "importance": 0.017062486009925687,
+        "abs_importance": 0.017062486009925687,
+        "rank": 52,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "Labor_Day",
+        "importance": -0.0159467936347727,
+        "abs_importance": 0.0159467936347727,
+        "rank": 53,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "Christmas_Day",
+        "importance": -0.01485308518148063,
+        "abs_importance": 0.01485308518148063,
+        "rank": 54,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "roll4w_radio",
+        "importance": 0.013726107523625072,
+        "abs_importance": 0.013726107523625072,
+        "rank": 55,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "adstock_instagram",
+        "importance": 0.013121826752516014,
+        "abs_importance": 0.013121826752516014,
+        "rank": 56,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "roll4w_tv",
+        "importance": -0.012528301035034776,
+        "abs_importance": 0.012528301035034776,
+        "rank": 57,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "lag4_twitter",
+        "importance": -0.011912627892749083,
+        "abs_importance": 0.011912627892749083,
+        "rank": 58,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "lag4_instagram",
+        "importance": -0.009656201467460617,
+        "abs_importance": 0.009656201467460617,
+        "rank": 59,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "adstock_twitter",
+        "importance": 0.008164789002223906,
+        "abs_importance": 0.008164789002223906,
+        "rank": 60,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "lag2_instagram",
+        "importance": 0.007343192310354183,
+        "abs_importance": 0.007343192310354183,
+        "rank": 61,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "roll4w_instagram",
+        "importance": 0.0022768396768384127,
+        "abs_importance": 0.0022768396768384127,
+        "rank": 62,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "sat_hill_facebook",
+        "importance": 9.492335367269784e-05,
+        "abs_importance": 9.492335367269784e-05,
+        "rank": 63,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "baseline_ridge",
+        "feature": "year_2024",
+        "importance": 0.0,
+        "abs_importance": 0.0,
+        "rank": 64,
+        "importance_type": "coefficient"
+      }
+    ],
+    "tuned_ridge": [
+      {
+        "model": "tuned_ridge",
+        "feature": "total_digital_spend",
+        "importance": 1.046910971771014,
+        "abs_importance": 1.046910971771014,
+        "rank": 1,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "sat_hill_tiktok",
+        "importance": 0.8446953857594004,
+        "abs_importance": 0.8446953857594004,
+        "rank": 2,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "adstock_facebook",
+        "importance": 0.5477447870261319,
+        "abs_importance": 0.5477447870261319,
+        "rank": 3,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "adstock_tv",
+        "importance": 0.4521435814936475,
+        "abs_importance": 0.4521435814936475,
+        "rank": 4,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "adstock_tiktok",
+        "importance": -0.4354752655543123,
+        "abs_importance": 0.4354752655543123,
+        "rank": 5,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "roll4w_facebook",
+        "importance": -0.4174353403678103,
+        "abs_importance": 0.4174353403678103,
+        "rank": 6,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "trend_linear",
+        "importance": 0.40189929584434975,
+        "abs_importance": 0.40189929584434975,
+        "rank": 7,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "sat_hill_facebook",
+        "importance": -0.36405858547825043,
+        "abs_importance": 0.36405858547825043,
+        "rank": 8,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "sat_hill_twitter",
+        "importance": 0.31392876798279323,
+        "abs_importance": 0.31392876798279323,
+        "rank": 9,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "sat_hill_instagram",
+        "importance": 0.31330705452062796,
+        "abs_importance": 0.31330705452062796,
+        "rank": 10,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "roll8w_facebook",
+        "importance": 0.30081427473810135,
+        "abs_importance": 0.30081427473810135,
+        "rank": 11,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "special_event",
+        "importance": 0.2554841625067091,
+        "abs_importance": 0.2554841625067091,
+        "rank": 12,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "is_q4",
+        "importance": 0.23111525369028546,
+        "abs_importance": 0.23111525369028546,
+        "rank": 13,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "lag4_facebook",
+        "importance": -0.2284208323244629,
+        "abs_importance": 0.2284208323244629,
+        "rank": 14,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "adstock_radio",
+        "importance": 0.21691146785774204,
+        "abs_importance": 0.21691146785774204,
+        "rank": 15,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "interact_digital_q4",
+        "importance": -0.2156184001588391,
+        "abs_importance": 0.2156184001588391,
+        "rank": 16,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "sat_hill_ooh",
+        "importance": 0.2037645679167469,
+        "abs_importance": 0.2037645679167469,
+        "rank": 17,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "adstock_ooh",
+        "importance": 0.1889657694381617,
+        "abs_importance": 0.1889657694381617,
+        "rank": 18,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "lag1_youtube",
+        "importance": 0.16735488502192852,
+        "abs_importance": 0.16735488502192852,
+        "rank": 19,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "lag2_youtube",
+        "importance": 0.1600367677462667,
+        "abs_importance": 0.1600367677462667,
+        "rank": 20,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "adstock_youtube",
+        "importance": -0.15551354206106682,
+        "abs_importance": 0.15551354206106682,
+        "rank": 21,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "roll8w_youtube",
+        "importance": 0.14893922398476034,
+        "abs_importance": 0.14893922398476034,
+        "rank": 22,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "adstock_instagram",
+        "importance": -0.12431539748308626,
+        "abs_importance": 0.12431539748308626,
+        "rank": 23,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "roll8w_tv",
+        "importance": -0.12038149876975628,
+        "abs_importance": 0.12038149876975628,
+        "rank": 24,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "sin_month",
+        "importance": 0.12012975519982878,
+        "abs_importance": 0.12012975519982878,
+        "rank": 25,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "lag4_youtube",
+        "importance": 0.11961259382288517,
+        "abs_importance": 0.11961259382288517,
+        "rank": 26,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "roll4w_youtube",
+        "importance": -0.11867602304024298,
+        "abs_importance": 0.11867602304024298,
+        "rank": 27,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "lag2_facebook",
+        "importance": -0.10233332688476886,
+        "abs_importance": 0.10233332688476886,
+        "rank": 28,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "roll4w_instagram",
+        "importance": 0.08860970695807,
+        "abs_importance": 0.08860970695807,
+        "rank": 29,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "adstock_twitter",
+        "importance": -0.08026676830667864,
+        "abs_importance": 0.08026676830667864,
+        "rank": 30,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "roll8w_twitter",
+        "importance": -0.0787928514196131,
+        "abs_importance": 0.0787928514196131,
+        "rank": 31,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "cos_week",
+        "importance": -0.06392138857601262,
+        "abs_importance": 0.06392138857601262,
+        "rank": 32,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "is_q3",
+        "importance": 0.06224372267262154,
+        "abs_importance": 0.06224372267262154,
+        "rank": 33,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "roll4w_ooh",
+        "importance": -0.06087620440935869,
+        "abs_importance": 0.06087620440935869,
+        "rank": 34,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "interact_tv_radio",
+        "importance": -0.05592130135142553,
+        "abs_importance": 0.05592130135142553,
+        "rank": 35,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "sat_hill_youtube",
+        "importance": 0.0542018071086399,
+        "abs_importance": 0.0542018071086399,
+        "rank": 36,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "sat_hill_radio",
+        "importance": 0.05226071210912964,
+        "abs_importance": 0.05226071210912964,
+        "rank": 37,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "year_2022",
+        "importance": 0.051766784175640415,
+        "abs_importance": 0.051766784175640415,
+        "rank": 38,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "sin_week",
+        "importance": -0.04896021983953688,
+        "abs_importance": 0.04896021983953688,
+        "rank": 39,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "roll4w_tiktok",
+        "importance": 0.048895924148760296,
+        "abs_importance": 0.048895924148760296,
+        "rank": 40,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "roll8w_ooh",
+        "importance": -0.0468344219798037,
+        "abs_importance": 0.0468344219798037,
+        "rank": 41,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "lag1_twitter",
+        "importance": 0.0441950809565847,
+        "abs_importance": 0.0441950809565847,
+        "rank": 42,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "roll4w_twitter",
+        "importance": -0.03136083665489269,
+        "abs_importance": 0.03136083665489269,
+        "rank": 43,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "Veterans_Day",
+        "importance": 0.030587311951540845,
+        "abs_importance": 0.030587311951540845,
+        "rank": 44,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "Independence_Day",
+        "importance": -0.028282461980146646,
+        "abs_importance": 0.028282461980146646,
+        "rank": 45,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "Thanksgiving",
+        "importance": -0.027461224342175912,
+        "abs_importance": 0.027461224342175912,
+        "rank": 46,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "New_Year's_Day",
+        "importance": -0.027407645478970878,
+        "abs_importance": 0.027407645478970878,
+        "rank": 47,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "lag2_twitter",
+        "importance": 0.027372479205411047,
+        "abs_importance": 0.027372479205411047,
+        "rank": 48,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "roll4w_tv",
+        "importance": -0.027144996273291404,
+        "abs_importance": 0.027144996273291404,
+        "rank": 49,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "lag4_instagram",
+        "importance": 0.023926343821932684,
+        "abs_importance": 0.023926343821932684,
+        "rank": 50,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "Christmas_Day",
+        "importance": -0.020660568803135458,
+        "abs_importance": 0.020660568803135458,
+        "rank": 51,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "Labor_Day",
+        "importance": -0.020524205829248018,
+        "abs_importance": 0.020524205829248018,
+        "rank": 52,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "lag2_instagram",
+        "importance": -0.011926463424695883,
+        "abs_importance": 0.011926463424695883,
+        "rank": 53,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "sat_hill_tv",
+        "importance": -0.007139680310703316,
+        "abs_importance": 0.007139680310703316,
+        "rank": 54,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "year_2023",
+        "importance": 0.007044034507698009,
+        "abs_importance": 0.007044034507698009,
+        "rank": 55,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "roll4w_radio",
+        "importance": 0.005419528971786117,
+        "abs_importance": 0.005419528971786117,
+        "rank": 56,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "roll8w_radio",
+        "importance": -0.0049173039230984905,
+        "abs_importance": 0.0049173039230984905,
+        "rank": 57,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "lag4_twitter",
+        "importance": 0.003726180241787308,
+        "abs_importance": 0.003726180241787308,
+        "rank": 58,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "roll8w_instagram",
+        "importance": -0.0030030722265631917,
+        "abs_importance": 0.0030030722265631917,
+        "rank": 59,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "lag1_instagram",
+        "importance": -0.0020134655963880196,
+        "abs_importance": 0.0020134655963880196,
+        "rank": 60,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "lag1_facebook",
+        "importance": -0.0010470011477844736,
+        "abs_importance": 0.0010470011477844736,
+        "rank": 61,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "cos_month",
+        "importance": 5.3127095061791976e-05,
+        "abs_importance": 5.3127095061791976e-05,
+        "rank": 62,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "roll8w_tiktok",
+        "importance": 2.2345935748812224e-05,
+        "abs_importance": 2.2345935748812224e-05,
+        "rank": 63,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "tuned_ridge",
+        "feature": "year_2024",
+        "importance": 0.0,
+        "abs_importance": 0.0,
+        "rank": 64,
+        "importance_type": "coefficient"
+      }
+    ],
+    "elasticnet": [
+      {
+        "model": "elasticnet",
+        "feature": "total_digital_spend",
+        "importance": 0.9615307146868607,
+        "abs_importance": 0.9615307146868607,
+        "rank": 1,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "sat_hill_tiktok",
+        "importance": 0.7990546263923904,
+        "abs_importance": 0.7990546263923904,
+        "rank": 2,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "adstock_tv",
+        "importance": 0.4310908109262028,
+        "abs_importance": 0.4310908109262028,
+        "rank": 3,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "trend_linear",
+        "importance": 0.39789892125141957,
+        "abs_importance": 0.39789892125141957,
+        "rank": 4,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "adstock_tiktok",
+        "importance": -0.38567673098147354,
+        "abs_importance": 0.38567673098147354,
+        "rank": 5,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "sat_hill_twitter",
+        "importance": 0.2690241193163762,
+        "abs_importance": 0.2690241193163762,
+        "rank": 6,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "special_event",
+        "importance": 0.25358539284018283,
+        "abs_importance": 0.25358539284018283,
+        "rank": 7,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "sat_hill_instagram",
+        "importance": 0.22308987764262858,
+        "abs_importance": 0.22308987764262858,
+        "rank": 8,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "sat_hill_ooh",
+        "importance": 0.20522070592576228,
+        "abs_importance": 0.20522070592576228,
+        "rank": 9,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "roll8w_youtube",
+        "importance": 0.197543832132447,
+        "abs_importance": 0.197543832132447,
+        "rank": 10,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "adstock_radio",
+        "importance": 0.19364744172445167,
+        "abs_importance": 0.19364744172445167,
+        "rank": 11,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "roll4w_facebook",
+        "importance": -0.19100072500390022,
+        "abs_importance": 0.19100072500390022,
+        "rank": 12,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "adstock_ooh",
+        "importance": 0.18216560646490623,
+        "abs_importance": 0.18216560646490623,
+        "rank": 13,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "roll8w_tv",
+        "importance": -0.10931022097097585,
+        "abs_importance": 0.10931022097097585,
+        "rank": 14,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "is_q4",
+        "importance": 0.10453765784031986,
+        "abs_importance": 0.10453765784031986,
+        "rank": 15,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "lag1_youtube",
+        "importance": 0.10036665445767906,
+        "abs_importance": 0.10036665445767906,
+        "rank": 16,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "sat_hill_radio",
+        "importance": 0.08461737591233481,
+        "abs_importance": 0.08461737591233481,
+        "rank": 17,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "interact_digital_q4",
+        "importance": -0.0825193607939477,
+        "abs_importance": 0.0825193607939477,
+        "rank": 18,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "roll8w_twitter",
+        "importance": -0.061119170056726256,
+        "abs_importance": 0.061119170056726256,
+        "rank": 19,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "lag2_youtube",
+        "importance": 0.05866417946926186,
+        "abs_importance": 0.05866417946926186,
+        "rank": 20,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "lag4_facebook",
+        "importance": -0.0562856302716238,
+        "abs_importance": 0.0562856302716238,
+        "rank": 21,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "interact_tv_radio",
+        "importance": -0.055972074846827535,
+        "abs_importance": 0.055972074846827535,
+        "rank": 22,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "roll8w_instagram",
+        "importance": 0.0511194527384718,
+        "abs_importance": 0.0511194527384718,
+        "rank": 23,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "roll4w_ooh",
+        "importance": -0.05036203608479417,
+        "abs_importance": 0.05036203608479417,
+        "rank": 24,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "roll8w_ooh",
+        "importance": -0.05000816711355241,
+        "abs_importance": 0.05000816711355241,
+        "rank": 25,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "roll4w_tiktok",
+        "importance": 0.049043959115489526,
+        "abs_importance": 0.049043959115489526,
+        "rank": 26,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "lag1_twitter",
+        "importance": 0.04883278526932785,
+        "abs_importance": 0.04883278526932785,
+        "rank": 27,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "year_2022",
+        "importance": 0.04705443314422044,
+        "abs_importance": 0.04705443314422044,
+        "rank": 28,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "roll4w_twitter",
+        "importance": -0.0442969881091592,
+        "abs_importance": 0.0442969881091592,
+        "rank": 29,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "is_q3",
+        "importance": 0.04395370496317173,
+        "abs_importance": 0.04395370496317173,
+        "rank": 30,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "sin_month",
+        "importance": 0.04316383932373189,
+        "abs_importance": 0.04316383932373189,
+        "rank": 31,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "Veterans_Day",
+        "importance": 0.024679024915376706,
+        "abs_importance": 0.024679024915376706,
+        "rank": 32,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "adstock_twitter",
+        "importance": -0.023389582996298033,
+        "abs_importance": 0.023389582996298033,
+        "rank": 33,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "roll4w_tv",
+        "importance": -0.02261627237915466,
+        "abs_importance": 0.02261627237915466,
+        "rank": 34,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "lag2_facebook",
+        "importance": -0.02215313794178099,
+        "abs_importance": 0.02215313794178099,
+        "rank": 35,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "Christmas_Day",
+        "importance": -0.021361378390161685,
+        "abs_importance": 0.021361378390161685,
+        "rank": 36,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "New_Year's_Day",
+        "importance": -0.021025893181273653,
+        "abs_importance": 0.021025893181273653,
+        "rank": 37,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "lag4_youtube",
+        "importance": 0.020330758837414458,
+        "abs_importance": 0.020330758837414458,
+        "rank": 38,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "Independence_Day",
+        "importance": -0.019684228450670707,
+        "abs_importance": 0.019684228450670707,
+        "rank": 39,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "cos_month",
+        "importance": -0.01914671196735279,
+        "abs_importance": 0.01914671196735279,
+        "rank": 40,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "lag2_twitter",
+        "importance": 0.018759788829347226,
+        "abs_importance": 0.018759788829347226,
+        "rank": 41,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "lag1_instagram",
+        "importance": 0.01774215498458367,
+        "abs_importance": 0.01774215498458367,
+        "rank": 42,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "roll8w_radio",
+        "importance": -0.017442305404410826,
+        "abs_importance": 0.017442305404410826,
+        "rank": 43,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "Thanksgiving",
+        "importance": -0.016895412134888994,
+        "abs_importance": 0.016895412134888994,
+        "rank": 44,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "Labor_Day",
+        "importance": -0.016622689787788556,
+        "abs_importance": 0.016622689787788556,
+        "rank": 45,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "roll8w_facebook",
+        "importance": 0.015221830110250164,
+        "abs_importance": 0.015221830110250164,
+        "rank": 46,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "roll4w_youtube",
+        "importance": -0.012776359020400136,
+        "abs_importance": 0.012776359020400136,
+        "rank": 47,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "roll4w_instagram",
+        "importance": 0.01067642588455141,
+        "abs_importance": 0.01067642588455141,
+        "rank": 48,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "roll4w_radio",
+        "importance": 0.008194155585989455,
+        "abs_importance": 0.008194155585989455,
+        "rank": 49,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "lag4_twitter",
+        "importance": -0.008040413470420392,
+        "abs_importance": 0.008040413470420392,
+        "rank": 50,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "lag1_facebook",
+        "importance": 0.00711056792112446,
+        "abs_importance": 0.00711056792112446,
+        "rank": 51,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "cos_week",
+        "importance": -0.005989749568812216,
+        "abs_importance": 0.005989749568812216,
+        "rank": 52,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "year_2024",
+        "importance": 0.0,
+        "abs_importance": 0.0,
+        "rank": 53,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "adstock_instagram",
+        "importance": 0.0,
+        "abs_importance": 0.0,
+        "rank": 54,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "adstock_youtube",
+        "importance": -0.0,
+        "abs_importance": 0.0,
+        "rank": 55,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "lag4_instagram",
+        "importance": -0.0,
+        "abs_importance": 0.0,
+        "rank": 56,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "sat_hill_tv",
+        "importance": 0.0,
+        "abs_importance": 0.0,
+        "rank": 57,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "year_2023",
+        "importance": 0.0,
+        "abs_importance": 0.0,
+        "rank": 58,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "sat_hill_facebook",
+        "importance": -0.0,
+        "abs_importance": 0.0,
+        "rank": 59,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "sin_week",
+        "importance": 0.0,
+        "abs_importance": 0.0,
+        "rank": 60,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "sat_hill_youtube",
+        "importance": -0.0,
+        "abs_importance": 0.0,
+        "rank": 61,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "lag2_instagram",
+        "importance": 0.0,
+        "abs_importance": 0.0,
+        "rank": 62,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "roll8w_tiktok",
+        "importance": -0.0,
+        "abs_importance": 0.0,
+        "rank": 63,
+        "importance_type": "coefficient"
+      },
+      {
+        "model": "elasticnet",
+        "feature": "adstock_facebook",
+        "importance": 0.0,
+        "abs_importance": 0.0,
+        "rank": 64,
+        "importance_type": "coefficient"
+      }
+    ],
+    "gradient_boosting": [
+      {
+        "model": "gradient_boosting",
+        "feature": "adstock_tiktok",
+        "importance": 107.0,
+        "abs_importance": 107.0,
+        "rank": 1,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "trend_linear",
+        "importance": 74.0,
+        "abs_importance": 74.0,
+        "rank": 2,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "sin_week",
+        "importance": 66.0,
+        "abs_importance": 66.0,
+        "rank": 3,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "total_digital_spend",
+        "importance": 60.0,
+        "abs_importance": 60.0,
+        "rank": 4,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "roll4w_tv",
+        "importance": 56.0,
+        "abs_importance": 56.0,
+        "rank": 5,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "adstock_tv",
+        "importance": 53.0,
+        "abs_importance": 53.0,
+        "rank": 6,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "lag1_twitter",
+        "importance": 52.0,
+        "abs_importance": 52.0,
+        "rank": 7,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "adstock_instagram",
+        "importance": 52.0,
+        "abs_importance": 52.0,
+        "rank": 8,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "roll4w_radio",
+        "importance": 49.0,
+        "abs_importance": 49.0,
+        "rank": 9,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "adstock_ooh",
+        "importance": 43.0,
+        "abs_importance": 43.0,
+        "rank": 10,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "interact_tv_radio",
+        "importance": 43.0,
+        "abs_importance": 43.0,
+        "rank": 11,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "roll4w_ooh",
+        "importance": 41.0,
+        "abs_importance": 41.0,
+        "rank": 12,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "roll4w_twitter",
+        "importance": 39.0,
+        "abs_importance": 39.0,
+        "rank": 13,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "sat_hill_tiktok",
+        "importance": 39.0,
+        "abs_importance": 39.0,
+        "rank": 14,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "lag2_instagram",
+        "importance": 38.0,
+        "abs_importance": 38.0,
+        "rank": 15,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "adstock_twitter",
+        "importance": 36.0,
+        "abs_importance": 36.0,
+        "rank": 16,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "lag2_youtube",
+        "importance": 32.0,
+        "abs_importance": 32.0,
+        "rank": 17,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "lag4_twitter",
+        "importance": 31.0,
+        "abs_importance": 31.0,
+        "rank": 18,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "roll8w_radio",
+        "importance": 28.0,
+        "abs_importance": 28.0,
+        "rank": 19,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "roll8w_tiktok",
+        "importance": 27.0,
+        "abs_importance": 27.0,
+        "rank": 20,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "roll4w_tiktok",
+        "importance": 26.0,
+        "abs_importance": 26.0,
+        "rank": 21,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "lag1_instagram",
+        "importance": 22.0,
+        "abs_importance": 22.0,
+        "rank": 22,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "lag2_twitter",
+        "importance": 20.0,
+        "abs_importance": 20.0,
+        "rank": 23,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "adstock_radio",
+        "importance": 20.0,
+        "abs_importance": 20.0,
+        "rank": 24,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "lag4_instagram",
+        "importance": 20.0,
+        "abs_importance": 20.0,
+        "rank": 25,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "sat_hill_tv",
+        "importance": 18.0,
+        "abs_importance": 18.0,
+        "rank": 26,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "roll4w_instagram",
+        "importance": 18.0,
+        "abs_importance": 18.0,
+        "rank": 27,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "sat_hill_instagram",
+        "importance": 18.0,
+        "abs_importance": 18.0,
+        "rank": 28,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "roll8w_tv",
+        "importance": 18.0,
+        "abs_importance": 18.0,
+        "rank": 29,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "roll8w_instagram",
+        "importance": 18.0,
+        "abs_importance": 18.0,
+        "rank": 30,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "adstock_facebook",
+        "importance": 17.0,
+        "abs_importance": 17.0,
+        "rank": 31,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "sat_hill_facebook",
+        "importance": 16.0,
+        "abs_importance": 16.0,
+        "rank": 32,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "sat_hill_twitter",
+        "importance": 15.0,
+        "abs_importance": 15.0,
+        "rank": 33,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "roll8w_ooh",
+        "importance": 15.0,
+        "abs_importance": 15.0,
+        "rank": 34,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "lag4_youtube",
+        "importance": 11.0,
+        "abs_importance": 11.0,
+        "rank": 35,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "sat_hill_ooh",
+        "importance": 10.0,
+        "abs_importance": 10.0,
+        "rank": 36,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "lag2_facebook",
+        "importance": 10.0,
+        "abs_importance": 10.0,
+        "rank": 37,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "cos_week",
+        "importance": 9.0,
+        "abs_importance": 9.0,
+        "rank": 38,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "lag1_youtube",
+        "importance": 9.0,
+        "abs_importance": 9.0,
+        "rank": 39,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "roll8w_twitter",
+        "importance": 8.0,
+        "abs_importance": 8.0,
+        "rank": 40,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "sat_hill_radio",
+        "importance": 8.0,
+        "abs_importance": 8.0,
+        "rank": 41,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "adstock_youtube",
+        "importance": 7.0,
+        "abs_importance": 7.0,
+        "rank": 42,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "lag4_facebook",
+        "importance": 6.0,
+        "abs_importance": 6.0,
+        "rank": 43,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "sin_month",
+        "importance": 4.0,
+        "abs_importance": 4.0,
+        "rank": 44,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "sat_hill_youtube",
+        "importance": 3.0,
+        "abs_importance": 3.0,
+        "rank": 45,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "lag1_facebook",
+        "importance": 3.0,
+        "abs_importance": 3.0,
+        "rank": 46,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "roll8w_facebook",
+        "importance": 3.0,
+        "abs_importance": 3.0,
+        "rank": 47,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "roll4w_facebook",
+        "importance": 3.0,
+        "abs_importance": 3.0,
+        "rank": 48,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "roll8w_youtube",
+        "importance": 2.0,
+        "abs_importance": 2.0,
+        "rank": 49,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "year_2023",
+        "importance": 1.0,
+        "abs_importance": 1.0,
+        "rank": 50,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "special_event",
+        "importance": 0.0,
+        "abs_importance": 0.0,
+        "rank": 51,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "Veterans_Day",
+        "importance": 0.0,
+        "abs_importance": 0.0,
+        "rank": 52,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "Labor_Day",
+        "importance": 0.0,
+        "abs_importance": 0.0,
+        "rank": 53,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "Independence_Day",
+        "importance": 0.0,
+        "abs_importance": 0.0,
+        "rank": 54,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "roll4w_youtube",
+        "importance": 0.0,
+        "abs_importance": 0.0,
+        "rank": 55,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "New_Year's_Day",
+        "importance": 0.0,
+        "abs_importance": 0.0,
+        "rank": 56,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "is_q4",
+        "importance": 0.0,
+        "abs_importance": 0.0,
+        "rank": 57,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "interact_digital_q4",
+        "importance": 0.0,
+        "abs_importance": 0.0,
+        "rank": 58,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "Thanksgiving",
+        "importance": 0.0,
+        "abs_importance": 0.0,
+        "rank": 59,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "year_2024",
+        "importance": 0.0,
+        "abs_importance": 0.0,
+        "rank": 60,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "year_2022",
+        "importance": 0.0,
+        "abs_importance": 0.0,
+        "rank": 61,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "cos_month",
+        "importance": 0.0,
+        "abs_importance": 0.0,
+        "rank": 62,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "is_q3",
+        "importance": 0.0,
+        "abs_importance": 0.0,
+        "rank": 63,
+        "importance_type": "gain"
+      },
+      {
+        "model": "gradient_boosting",
+        "feature": "Christmas_Day",
+        "importance": 0.0,
+        "abs_importance": 0.0,
+        "rank": 64,
+        "importance_type": "gain"
+      }
+    ]
+  }
+}
